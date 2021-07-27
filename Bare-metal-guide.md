@@ -1,0 +1,1 @@
+In this guide you will find out how to run Centaur OS on your own hardware.
