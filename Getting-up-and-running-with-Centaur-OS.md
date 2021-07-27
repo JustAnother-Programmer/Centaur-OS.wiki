@@ -17,5 +17,5 @@ Example usage of above command: ```qemu-system-i386 -hda C:/Users/Test/Downloads
 
 This will launch the QEMU emulator with Centaur OS! You can now freely explore the operating system.
 
-**Would you prefer to run Centaur OS on bare metal? See here [Bare metal guide](e)**
+**Would you prefer to run Centaur OS on bare metal? See here [Bare metal guide](https://github.com/JustAnother-Programmer/Centaur-OS/wiki/Bare-metal-guide)**
 
