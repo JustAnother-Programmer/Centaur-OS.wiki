@@ -4,6 +4,7 @@ Resources needed:
 - [QEMU](https://www.qemu.org/download/)
 
 **How to install Centaur OS:**
+
 **1.** Install QEMU for your host OS
 
 **2.** Navigate to the release/raw folder in the repository
