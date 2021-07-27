@@ -1,3 +1,3 @@
-**Users Manual:**
+**User Manual:**
 
 **For Developers:**
