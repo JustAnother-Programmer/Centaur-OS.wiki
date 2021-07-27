@@ -1,6 +1,6 @@
 List of response code translations for developers:
 
-| Error Code | Name                 | Explanation                                                                                  |
+| Code       | Name                 | Explanation                                                                                  |
 |------------|----------------------|----------------------------------------------------------------------------------------------|
 | 0          | **CENTAUROS_ALL_OK** | No error has occurred,  operation performed as expected                                      |
 | 1          | **EIO**              | There was an IO error, this could be many things  such as a file not existing on disk        |
