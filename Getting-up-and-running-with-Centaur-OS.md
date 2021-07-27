@@ -11,9 +11,9 @@ Resources needed:
 
 **3.** Download os.bin
 
-**4.** Go into the terminal or command prompt and type ```qemu-system-i386 <path to folder where os.bin is located>/os.bin```
+**4.** Go into the terminal or command prompt and type ```qemu-system-i386 -hda <path to folder where os.bin is located>/os.bin```
 
-Example usage of above command: ```qemu-system-i386 C:/Users/Test/Downloads/os.bin```
+Example usage of above command: ```qemu-system-i386 -hda C:/Users/Test/Downloads/os.bin```
 
 This will launch the QEMU emulator with Centaur OS! You can now freely explore the operating system.
 
