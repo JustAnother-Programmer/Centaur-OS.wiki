@@ -3,7 +3,7 @@ In this guide you will find out how to run Centaur OS.
 Resources needed:
 - [QEMU](https://www.qemu.org/download/)
 
-**How to install Centaur OS:**
+**How to run Centaur OS:**
 
 **1.** Install QEMU for your host OS
 
