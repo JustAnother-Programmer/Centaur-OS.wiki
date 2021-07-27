@@ -3,3 +3,4 @@
 * [Running on your own hardware](https://github.com/JustAnother-Programmer/Centaur-OS/wiki/Bare-metal-guide)
 
 **For Developers:**
+* [Kernel Response Codes](https://github.com/JustAnother-Programmer/Centaur-OS/wiki/Response-Codes)
