@@ -10,5 +10,6 @@ List of response code translations for developers:
 | 5          | **EFSNOTUS**         | The part of the filesystem that was trying to  be accessed could not due to ownership rights |
 | 6          | **ERDONLY**          | The file is read-only and cannot be written to                                               |
 | 7          | **EUNIMP**           | The function being called is unimplemented                                                   |
+| 8          | **EISTKN**           | The process or process slot requested is in use and cannot be issued                         |
 
 These codes are defined in [status.h](https://github.com/JustAnother-Programmer/Centaur-OS/blob/main/src/status.h).
