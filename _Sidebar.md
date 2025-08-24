@@ -4,3 +4,4 @@
 
 **For Developers:**
 * [Kernel Response Codes](https://github.com/JustAnother-Programmer/Centaur-OS/wiki/Response-Codes)
+* [Compiling From Source](https://github.com/JustAnother-Programmer/Centaur-OS/wiki/Compiling-From-Source)
